@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Validación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor-formulario">
+        <h2>Registro</h2>
+        <form id="miFormulario">
+            
+            <div class="grupo-input">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresá tu nombre" pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+" required>
+                <span class="error-msg" id="error-nombre">Solo se permiten letras.</span>
+            </div>
+
+            <div class="grupo-input">
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Ingresá tu apellido" pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+" required>
+                <span class="error-msg" id="error-apellido">Solo se permiten letras.</span>
+            </div>
+
+            <div class="grupo-input">
+                <label for="dni">DNI:</label>
+                <input type="text" id="dni" name="dni" placeholder="Sin puntos ni espacios" pattern="\d{7,8}" maxlength="8" required>
+                <span class="error-msg" id="error-dni">Ingresá un DNI válido (7 u 8 números).</span>
+            </div>
+
+            <button type="submit">Enviar Formulario</button>
+            <p id="mensaje-exito" class="oculto">¡Formulario enviado con éxito!</p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
